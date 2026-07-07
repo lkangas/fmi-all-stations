@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FMI stations — all-Finland observations</title>
+<link rel="stylesheet" href="vendor/uPlot.min.css?v=20260702-134412">
+<link rel="stylesheet" href="style.css?v=20260702-134412">
+</head>
+<body>
+<header>
+  <h1>FMI stations</h1>
+  <select id="quantity" title="Quantity"></select>
+  <div id="ranges" class="seg" title="Time range"></div>
+  <span id="rangenote" class="muted" hidden>7 d view: 30-min samples</span>
+  <span class="spacer"></span>
+  <span id="stationcount" class="muted"></span>
+  <span id="updated" class="muted"></span>
+</header>
+<div id="banner" hidden><span id="bannermsg"></span><button id="retry">Retry</button></div>
+<main>
+  <section id="mapcard" class="card" aria-label="Station map"></section>
+  <section id="chartcard" class="card">
+    <div id="chips"></div>
+    <div id="chartwrap">
+      <div id="chart"></div>
+      <div id="tooltip" hidden></div>
+      <div id="overlay"><div class="spin"></div><span id="overlaymsg">Fetching stations…</span></div>
+    </div>
+  </section>
+</main>
+<footer>Data: <a href="https://en.ilmatieteenlaitos.fi/open-data" target="_blank" rel="noopener">Finnish Meteorological Institute</a> open data (CC BY 4.0) · Times shown in Europe/Helsinki · Hover a line or a map dot to identify a station, click to pin, drag to zoom, double-click to reset.</footer>
+<script src="vendor/uPlot.iife.min.js?v=20260702-134412"></script>
+<script src="data/finland-geo.js?v=20260702-134412"></script>
+<script src="config.js?v=20260702-134412"></script>
+<script src="data.js?v=20260702-134412"></script>
+<script src="chart.js?v=20260702-134412"></script>
+<script src="map.js?v=20260702-134412"></script>
+<script src="app.js?v=20260702-134412"></script>
+</body>
+</html>
